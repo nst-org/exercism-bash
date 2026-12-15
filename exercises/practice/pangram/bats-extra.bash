@@ -3,6 +3,12 @@
 # * https://github.com/bats-core/bats-assert
 #
 # Comments have been removed to save space. See the git repos for full source code.
+#
+# Beginner guide: how the pangram tests use these helpers
+#   run bash pangram.sh 'text'  runs the script and saves its exit code in $status and its output in $output (run comes from bats itself)
+#   assert_success              passes if the script exited with status 0
+#   assert_output "true"        by default passes only if the output is exactly the text given
+# Other helpers (assert_failure, assert_line, refute_output, ...) are defined below.
 
 ############################################################
 #
