@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 
-    while IFS= read -r line; do
+    while IFS= read -r line || [[ -n $line ]]; do
 
 
 while true; do
