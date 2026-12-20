@@ -67,6 +67,7 @@ batslib_err() {
 batslib_count_lines() {
   local -i n_lines=0
   local line
+  # Count the final non-empty line even when it has no trailing newline.
   while IFS='' read -r line || [[ -n $line ]]; do
     (( ++n_lines ))
   done < <(printf '%s' "$1")
