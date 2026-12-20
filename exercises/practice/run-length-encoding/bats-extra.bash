@@ -3,6 +3,17 @@
 # * https://github.com/bats-core/bats-assert
 #
 # Comments have been removed to save space. See the git repos for full source code.
+#
+# Quick guide for beginners: the exercise's .bats file loads this file
+# with `load bats-extra`, so you normally do not edit it. After `run cmd`,
+# these helper functions check the result:
+#   assert_success            -> the command exited with status 0
+#   assert_failure [status]   -> the command exited non-zero (optionally this status)
+#   assert_output "text"      -> output matches exactly (--partial, --regexp, --stdin)
+#   assert_line [-n N] "text" -> an output line matches (N is 0-based)
+#   refute_output "text"      -> output does not match
+#   refute_line [-n N] "text" -> no output line matches
+#   assert_equal "a" "b"      -> two values are equal
 
 ############################################################
 #
