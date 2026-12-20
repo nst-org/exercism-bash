@@ -3,6 +3,13 @@
 # * https://github.com/bats-core/bats-assert
 #
 # Comments have been removed to save space. See the git repos for full source code.
+#
+# Quick guide for beginners:
+# * This file is loaded automatically by prime_factors.bats via `load bats-extra`.
+# * You do not need to edit it to solve the exercise.
+# * Common test helpers: assert_success, assert_failure, assert_output,
+#   assert_line, assert_equal, assert, refute, refute_line, refute_output, fail.
+# * Functions prefixed with `batslib_` are internal formatting helpers.
 
 ############################################################
 #
