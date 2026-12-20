@@ -32,6 +32,7 @@ Given a string the program should check if the provided string is a valid ISBN-1
 Putting this into place requires some thinking about preprocessing/parsing of the string prior to calculating the check digit for the ISBN.
 
 The program should be able to verify ISBN-10 both with and without separating dashes.
+It should print `true` for a valid ISBN-10 and `false` otherwise, exiting with status `0` (including for invalid or empty inputs).
 
 ## Caveats
 
