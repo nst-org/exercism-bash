@@ -238,6 +238,12 @@ assert_line() {
     return $?
   fi
 
+  if (( is_match_line )) && (( idx >= ${#lines[@]} )); then
+    echo "line index out of range: $idx" \
+    | batslib_decorate 'ERROR: assert_line' \
+    | fail
+    return $?
+  fi
   # Arguments.
   local -r expected="$1"
 
